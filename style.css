@@ -2,8 +2,9 @@
     --beige-color: #fdf4e2;
     --orange-color: #DA661A;
     --pink-color: #de6451;
-    --green-color: #343d25;
-    --light-green-color: #485435;
+    --d-pink-color: #b95444;
+    --green-color: #333c24;
+    --light-green-color: #4a5737;
     --brown-color: #69330f;
     --heading-font: 'Buenard', serif;
 }
@@ -33,7 +34,6 @@
             padding: 0.5rem 5%;
             margin-top: 1.5rem;
             margin-bottom: 1rem;
-            /*font-weight: normal;*/
         }
         h3 {
             text-align: left;
@@ -69,23 +69,53 @@
 }
 
 .btn {
+    display: inline-block;
+    position: relative;
     padding: 4px 20px;
     text-decoration: none;
+    font-family: "Montserrat", sans-serif;
     font-weight: bold;
-    font-size: 1.1rem;
+    font-size: .9rem;
     border-radius: 6px; 
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+
 }
 
 .btn.primary {
     background-color: var(--pink-color);
     color: var(--beige-color); 
     border: 2px solid var(--pink-color);
+    box-shadow: 0 6px 0 var(--d-pink-color);
+}
+
+.btn.primary:hover {
+    transform: translateY(6px); 
+    box-shadow: 0 0 0 var(--d-pink-color);
 }
 
 .btn.secondary {
     background-color: var(--light-green-color);
     color: var(--beige-color); 
     border: 2px solid var(--light-green-color);
+    box-shadow: 0 6px 0 var(--green-color);
+}
+
+.btn.secondary:hover {
+    transform: translateY(6px); 
+    box-shadow: 0 0 0 var(--green-color);
+}
+
+.btn:hover::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -6px;
+    height: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn { transition: none; }
 }
 
 .icon-circle {
@@ -103,7 +133,7 @@
 .icon-circle:hover {
     background-color: var(--beige-color);
     color: var(--green-color);
-    transform: translateY(-3px); 
+    transform: translateY(3px); 
 }
 
 .split-layout {
@@ -171,7 +201,7 @@ footer {
     align-items: center; 
     padding: 60px 5%;
     margin-top: 80px;
-    background-color: var(--green-color); 
+    background-color: var(--light-green-color); 
     color: var(--beige-color); 
     text-align: left; 
 }
