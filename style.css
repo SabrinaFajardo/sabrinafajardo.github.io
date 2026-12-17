@@ -7,6 +7,7 @@
     --light-green-color: #4a5737;
     --brown-color: #69330f;
     --heading-font: 'Buenard', serif;
+    --name-font: 'Martel', sans-serif;
 }
 
     body {
@@ -25,8 +26,10 @@
         text-align: center;
         color: var(--green-color);
         h1 {
+            font-family: var(--name-font);
             letter-spacing: 4px;
-            font-size: 3.2rem;
+            font-size: 3rem;
+            font-weight: 800;
             margin-bottom: 0;
         }
         h2 {
