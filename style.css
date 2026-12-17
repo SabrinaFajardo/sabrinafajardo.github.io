@@ -1,3 +1,5 @@
+/* ===== Variables ===== */
+
 :root {
     --beige-color: #fdf4e2;
     --orange-color: #DA661A;
@@ -10,59 +12,65 @@
     --name-font: 'Martel', sans-serif;
 }
 
-    body {
-        font-family: -apple-system, var(--heading-font), "Segoe UI", Roboto, 
-        Helvetica, Arial, sans-serif;
-        line-height: 1.6;
-        margin: 0;
-        padding: 0;
-        color: var(--green-color);
-        background-color: var(--beige-color);
+/* ===== Base Styles ===== */
 
-    }
+body {
+    font-family: -apple-system, var(--heading-font), "Segoe UI", Roboto, 
+    Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: var(--green-color);
+    background-color: var(--beige-color);
 
-    header {
-        padding: 1rem 5%;
-        text-align: center;
-        color: var(--green-color);
-        h1 {
-            font-family: var(--name-font);
-            letter-spacing: 4px;
-            font-size: 3rem;
-            font-weight: 800;
-            margin-bottom: 0;
-        }
-        h2 {
-            font-size: 2rem;
-            padding: 0.5rem 5%;
-            margin-top: 1.5rem;
-            margin-bottom: 1rem;
-        }
-        h3 {
-            text-align: left;
-        }
-    }
+}
 
-    main {
-        max-width: 1000px;
-        margin: 1rem auto;
-        padding: 0 20px;
-        p {
-            font-size: 1.25rem
-        }
-    }
+section {
+    margin-bottom: 3rem;
+}
 
-    section {
-        margin-bottom: 3rem;
-    }
+h1, h2, h3 {
+    color: var(--green-color);
+}
 
-    h1, h2, h3 {
-        color: var(--green-color);
-    }
+/* ===== Layout ===== */
 
-    .accent {
-        color: var(--brown-color); 
+header {
+    padding: 1rem 5%;
+    text-align: center;
+    color: var(--green-color);
+    h1 {
+        font-family: var(--name-font);
+        letter-spacing: 4px;
+        font-size: 3rem;
+        font-weight: 800;
+        margin-bottom: 0;
     }
+    h2 {
+        font-size: 2rem;
+        padding: 0.5rem 5%;
+        margin-top: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    h3 {
+        text-align: left;
+    }
+}
+
+main {
+    max-width: 1000px;
+    margin: 1rem auto;
+    padding: 0 20px;
+    p {
+        font-size: 1.25rem
+    }
+}
+
+.accent {
+    color: var(--brown-color); 
+}
+
+/* ===== Components ===== */
 
 .button-container {
     display: flex;
@@ -115,10 +123,6 @@
     right: 0;
     top: -6px;
     height: 6px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .btn { transition: none; }
 }
 
 .icon-circle {
@@ -178,12 +182,6 @@
     max-width: 70%; 
 }
 
-@media (max-width: 768px) {
-    .split-layout {
-        flex-direction: column; 
-    }
-}
-
 .divider-container {
     display: flex;
     align-items: center;
@@ -219,14 +217,6 @@ footer h2 {
     display: flex;
     gap: 24px;
     
-}
-
-@media (max-width: 768px) {
-    footer {
-        flex-direction: column;
-        text-align: center;
-        gap: 32px;
-    }
 }
 
 header.top-bar {
@@ -324,4 +314,24 @@ header.top-bar h1 {
     width: 100%;
     height: 100%;
     border: 0;
+}
+
+/* ===== Media ===== */
+
+@media (prefers-reduced-motion: reduce) {
+    .btn { transition: none; }
+}
+
+@media (max-width: 768px) {
+    .split-layout {
+        flex-direction: column; 
+    }
+}
+
+@media (max-width: 768px) {
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 32px;
+    }
 }
