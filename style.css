@@ -61,6 +61,7 @@ main {
     max-width: 1000px;
     margin: 1rem auto;
     padding: 0 20px;
+    overflow-x: clip;
     p {
         font-size: 1.25rem
     }
@@ -447,6 +448,32 @@ header.top-bar h1 {
 @media (max-width: 768px) {
     .split-layout {
         flex-direction: column; 
+    }
+
+    header h1 {
+        font-size: 2rem;
+        letter-spacing: 2px;
+    }
+
+    header.top-bar h1 {
+        font-size: 1.6rem;
+    }
+
+    header h2 {
+        font-size: 1.4rem;
+    }
+
+    main p {
+        font-size: 1.1rem;
+    }
+
+    .button-container {
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .split-layout .photo-box {
+        order: -1;
     }
 }
 
