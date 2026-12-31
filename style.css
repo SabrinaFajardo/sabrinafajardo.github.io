@@ -451,7 +451,15 @@ header.top-bar h1 {
     animation: none;
     }
     .carousel-track { scroll-behavior: auto; }
+    .hidden-left,
+    .hidden-right {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 }
+
+/* ===== Mobile ===== */
 
 @media (max-width: 768px) {
     .split-layout {
@@ -483,23 +491,31 @@ header.top-bar h1 {
     .split-layout .photo-box {
         order: -1;
     }
-}
 
-@media (max-width: 768px) {
     footer {
         flex-direction: column;
         text-align: center;
         gap: 32px;
     }
-}
-
-@media (max-width: 768px) {
+    
     .slide-image {
         height: 320px;
     }
 
     .carousel {
         gap: 8px;
+    }
+
+    .hidden-right {
+        transform: translateX(40px);
+    }
+
+    .hidden-left {
+        transform: translateX(-40px);
+    }
+
+    .show-scroll {
+        transform: translateX(0);
     }
 }
 
